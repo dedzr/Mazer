@@ -1,0 +1,24 @@
+.maze-grid{
+  height:40px;
+  width:40px;
+  background-color: white;
+  border: 1px solid black;
+}
+
+
+.maze-grid.wall{
+  background-color: black;
+}
+
+.maze-grid.start{
+  background-color: green;
+}
+
+.maze-grid.end
+{
+  background-color: red;
+}
+
+.visited{
+  background-color: lightblue;
+}

@@ -1,0 +1,21 @@
+.outer-container{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap:30px;
+  
+ 
+}
+
+
+.buttons-container{
+  display:flex;
+  
+  gap:20px;
+}
+
+
+
+
+
